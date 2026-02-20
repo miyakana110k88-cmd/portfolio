@@ -1,0 +1,159 @@
+@charset "utf-8";
+/* ========================
+Article header
+======================== */
+
+.article__header{
+    padding: 48px ;
+}
+
+.topic{
+    text-align: center;
+    font-size: 2.4rem;
+}
+
+.form{
+    margin-top: 24px;
+}
+
+.form__parts{
+    margin-top: 32px;
+}
+
+.form__category{
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+.form__category::before{
+    display: inline-block;
+    content: '必須';
+    height: 18px;
+    width: 34px;
+    text-align: center;
+    background-color: #ec6969;
+    color: white;
+    font-size: 1.2rem;
+    border-radius: 2px;
+    margin-right: 4px;
+}
+
+
+.group{
+    margin-top: 8px;
+}
+
+input[type="text"],
+.group--select,
+.group__textAre{
+    display: block;
+    width: 100%;
+    padding: 8px 16px;
+    border-radius: 2px;
+    border: 1px solid #939494;
+    font-size: 1.4rem;
+}
+
+input[type="text"]:focus,
+.group--select:focus,
+.group__textAre:focus{
+    outline: solid 1px #BFC8BF;
+}
+
+::placeholder{
+    color: #939494;
+}
+
+.group__textAre{
+    min-height: 148px;
+}
+
+.policy{
+    display: block;
+}
+
+.form__parts--policy{
+    margin-top: 24px;
+}
+
+.policy{
+    font-size: 1.5rem;
+}
+
+.pl{
+    color: blue;
+    border-bottom:  solid 1px blue;
+    display: inline;
+}
+
+input[type="checkbox"]{
+    width: 16px;
+    height: 16px;
+    border: 1px solid gray;
+    background: white;
+    margin-right: 10px;
+}
+
+input[type="checkbox"]:checked{
+    position: relative;
+}
+
+input[type="checkbox"]:checked::after {
+    display: inline-block;
+    content: '';
+    width: 10px;
+    height: 5px;
+    border-left: 2px solid red;
+    border-bottom: 2px solid red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%) rotate(-45deg);
+}
+
+.btn--form{
+    display: block;
+    width: 187px;
+    height: 46px;
+    border-color: #333;
+    padding: 12px 0 20px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.4rem;
+    border-radius: 50px;
+    margin-top: 20px;
+    border: 1px solid #333;
+}
+
+/* form pc */
+@media screen and (min-width: 769px) {
+    .form{
+        max-width: 570px ;
+        margin: 0 auto;
+    }
+
+    .form__parts{
+        display: flex;
+        align-items: center;
+        gap: 0 20px;
+    }
+
+    .form__category{
+        width: 177px;
+        flex-shrink: 0;
+    }
+
+    .group{
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .group--text{
+        width: 100%;
+    }
+
+    .policy{
+        display: block;
+        margin: 0 auto;
+    }
+}

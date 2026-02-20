@@ -1,0 +1,287 @@
+@charset "utf-8";
+/* ========================
+main
+======================== */
+/* article header */
+
+.mainTopics{
+    padding: 48px 6.4%;
+}
+
+.mainTopics__txt_1,
+.mainTopics__txt_2{
+    margin-top: 24px;
+    text-align: center;
+}
+
+.mainTopics__txt_2{
+    margin-top: 10px;
+}
+
+.section__topic_0{
+    color: #989292;
+    font-family: "Noto Sans JP";
+    font-size: 10px;
+    text-align: center;
+}
+
+/* article header pc */
+@media screen and (min-width: 769px) {
+    
+    .mainTopics{
+        padding: 90px 0;
+        max-width: 1280px;
+        margin: 0 auto;
+    }
+
+    .spBr{
+        display: none;
+    }
+
+    .mainTopics__txt{
+        margin-top: 50px;
+    }
+
+    .mainTopics__txt_1,
+    .mainTopics__txt_2{
+        color: #474141;
+        font-size: 1.8rem;
+    }
+
+}
+/* pc 769px */
+
+/* kidsspace */
+.section--kidsSpace{
+    padding: 48px 6.4%;
+    background-color: #F2F5ED;
+}
+
+.kidsspace__txt{
+    margin-top: 24px;
+    text-align: center;
+}
+
+.kidsspace__txt__1{
+    margin-top: 50px;
+}
+
+.kidsSpace__item{
+    margin-top: 24px;
+    text-align: center;
+}
+
+.kidsSpace__name{
+    margin-top: 10px;
+}
+
+.kidsSpace__img{
+    margin-top: 30px;
+}
+
+.kidsSpace__item__2{
+    margin: 0 40% 0 20%;
+}
+
+.kidsSpace__item__3{
+    margin: 0 20% 0 40%;
+}
+
+/* fadeIn */
+.fadeIn{
+    transform: translate(0, 50px);
+    opacity: 0;
+    transition: 0.8s;
+}
+
+.fadeIn.animated{
+    transform: translate(0, 0);
+    opacity: 1;
+}
+
+
+/* .kidsSpace pc */
+@media screen and (min-width: 769px) {
+    .section--kidsSpace{
+        padding: 90px 0;
+    }
+
+    .kidsspace__txt,
+    .kidsSpace{
+        font-size: 1.8rem;
+    }
+
+    .kidsSpace__img{
+        margin-top: 60px;
+    }
+}
+
+/* Menu */
+
+.section--menu{
+    padding: 48px 0;
+    text-align: center;
+}
+
+.menu__food{
+    padding: 30px 0;
+}
+
+.menu__list{
+    margin-left: 60px;
+}
+
+/* pc menu */
+@media screen and (min-width: 769px) {
+    .menu__list{
+        display: flex;
+        padding: 90px 0 0;
+        /* max-width: 1280px; */
+        margin: 0 auto;
+        justify-content: center;
+        /* gap: 34px; */
+    }
+
+    .menu__txt{
+        font-size: 1.5rem;
+    }
+}
+
+.instagram{
+    padding: 70px 0 50px;
+    background-color: #F2F5ED;
+}
+
+.instagram__tytle{
+    color: #333;
+    font-size: 2rem;
+    border-bottom:  solid 1px #3DC9C7;
+    display: inline;
+}
+
+.instagram__txt{
+    font-size: 1.4rem;
+}
+
+.instagram__item{
+    /* font-family: Parisienne; */
+    font-size: 3.5rem;
+    margin-top: 24px;
+}
+
+.instagram__img{
+    margin-top: 20px;
+    margin-bottom: 70px;
+}
+
+/* Event */
+
+.section--event{
+    text-align: center;
+}
+
+.event__name{
+    color: #34302E;
+    font-size: 1.4rem;
+}
+
+.eventImg__sp{
+    margin-top: 20px;
+}
+
+.eventImg__pc{
+    display: none;
+}
+
+.btn{
+    display: block;
+    width: 187px;
+    height: 46px;
+    border-color: #333;
+    padding: 12px 0 20px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.4rem;
+    border-radius: 50px;
+    margin-top: 20px;
+    border: 1px solid #333;
+}
+
+/* Event pc */
+@media screen and (min-width: 769px) {
+    .section--event{
+        padding: 20px 60px 60px;
+        max-width: 1280px;
+        margin: 0 auto;
+    }
+
+    .eventImg__sp{
+        display: none;
+    }
+
+    .eventImg__pc{
+        display: flex;
+        padding: 32px;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .event__name{
+        font-size: 2rem;
+        padding: 20px;
+    }
+
+}
+
+/* Access */
+.section--access{
+    padding: 48px 6.4%;
+    text-align: center;
+    background-color: #F2F5ED;
+    margin-top: 45px;
+}
+
+.address{
+    margin-top: 10px;
+    color: #645E5E;
+    font-size: 1.4rem;
+}
+
+.map{
+    width: 100%;
+    height: 400px;
+    margin: 24px auto;
+    /* justify-content: center; */
+}
+
+.map__txt{
+    margin-top: 15px;
+    text-align: left;
+    justify-content: center;
+}
+
+/* Access pc */
+@media screen and (min-width: 769px) {
+    .section--access{
+        margin: 0 auto;
+    }
+
+    .address{
+        font-size: 1.8rem;
+    }
+
+    .map__txt{
+        font-size: 1.8rem;
+    }
+
+}
+/* pc 769px */
+
+.movie{
+    display: block;
+    width: 85%;
+    height: 60%;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+}
+
